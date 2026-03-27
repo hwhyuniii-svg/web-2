@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    
+.main-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.header-section,
+.about-me,
+.skills,
+.call-to-action,
+.footer-section {
+    border: 4px solid black;
+    padding: 20px;
+    background: white;
+    box-shadow: 8px 8px 0 black;
+}
+
+.header-section {
+    text-align: center;
+    background: yellow;
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.about-me {
+    background: #ff4d4d;
+    color: white;
+
+}.skills {
+    background: #0099ff;
+    color: white;
+}
+
+.call-to-action {
+    background-color: yellow;
+
+    background-image: radial-gradient(black 2px, transparent 2px);
+    background-size: 20px 20px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    flex: 1 1 45%;
+    background: white;
+    color: black;
+    padding: 10px;
+    border: 3px solid black;
+    box-shadow: 4px 4px 0 black;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 20px;
+
+    background: red;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    border: 3px solid black;
+    box-shadow: 4px 4px 0 black;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 black;
+}
+
+.footer-section {
+    text-align: center;
+    background: black;
+    color: yellow;
+}
+
